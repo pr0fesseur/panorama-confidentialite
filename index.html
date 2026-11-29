@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vue — confidentialité</title>
+<style>
+  body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 680px; margin: 2.5em auto; padding: 0 1.2em; color: #1d1d1f; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.8em; }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } a { color: #f0a070; } }
+  .discret { color: #888; font-size: .9em; }
+</style>
+</head>
+<body>
+<h1>Vue — politique de confidentialité</h1>
+<p class="discret">Dernière mise à jour : 29 novembre 2026.</p>
+
+<p><strong>En résumé : rien ne quitte votre iPhone.</strong> Vue n'a pas de compte, pas de publicité, pas de
+mesure d'audience, pas de suivi, et aucun serveur à elle.</p>
+
+<h2>Ce qui reste sur votre iPhone</h2>
+<ul>
+  <li>Votre position, l'orientation de l'iPhone et l'image de la caméra servent à nommer ce que vous visez.
+      Elles ne sont ni enregistrées ni envoyées.</li>
+  <li>Vos sorties (traces, temps, distance, dénivelé), l'historique « Mes vues », vos favoris et les régions
+      téléchargées sont rangés sur l'iPhone, dans l'appli. Vous pouvez les effacer à tout moment.</li>
+  <li>Si vous l'autorisez, Vue écrit vos sorties dans l'app Santé d'Apple et y relit votre fréquence cardiaque
+      et votre poids. Ces données restent dans Santé, sur l'appareil.</li>
+  <li>Si vous l'autorisez, Vue lit dans votre Photothèque les photos prises pendant une sortie, pour les montrer
+      dans son détail. Elle ne les copie ni ne les envoie.</li>
+</ul>
+
+<h2>Ce que Vue demande à des services publics</h2>
+<p>Pour fonctionner, Vue interroge directement des sources de données ouvertes. Ces requêtes contiennent
+seulement <strong>la zone de carte affichée ou demandée</strong> (ou le nom d'un lieu, ou l'identifiant d'un
+monument), jamais votre identité, ni un identifiant de l'appareil, ni votre historique :</p>
+<ul>
+  <li>OpenStreetMap (Overpass) : les lieux et les parcours d'une zone ;</li>
+  <li>dalles de relief publiques (AWS Open Data) ;</li>
+  <li>data.gouv.fr : monuments historiques (Mérimée) et sites touristiques (DATAtourisme) d'une zone ;</li>
+  <li>Wikipédia, Wikidata, Wikivoyage, Wikimedia Commons : la fiche et la photo d'un lieu ;</li>
+  <li>OpenTopoMap et CyclOSM : les fonds de carte de la zone affichée ;</li>
+  <li>CelesTrak : les orbites des satellites ; adsb.lol : les avions autour de la zone affichée ;</li>
+  <li>Apple Plans : la carte et la recherche de lieux, selon les règles d'Apple.</li>
+</ul>
+<p>Comme tout site web, ces services voient l'adresse IP de la connexion. Vue ne leur transmet rien d'autre.</p>
+
+<h2>Notifications</h2>
+<p>Les notifications (annonces en roulant, écart à un parcours) sont créées sur l'iPhone ; elles ne passent
+par aucun serveur.</p>
+
+<h2>Contact</h2>
+<p>Pour toute question : <a id="contact" href="mailto:professeur@puzzzle.fr">professeur@puzzzle.fr</a>.</p>
+</body>
+</html>
